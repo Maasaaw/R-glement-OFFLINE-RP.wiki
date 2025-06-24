@@ -1,6 +1,6 @@
-# Règlement Serveur GTA RP
+# Règlement OFFLINE RP
 
-Bienvenue sur le wiki officiel du serveur GTA RP de Maasaaw.
+Bienvenue sur le wiki officiel de OFFLINE créé par Masaw.
 
 Ce wiki contient toutes les règles officielles, procédures, et informations pour un RP immersif et respectueux.
 
