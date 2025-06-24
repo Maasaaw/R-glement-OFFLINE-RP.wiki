@@ -1,1 +1,1 @@
-Welcome to the R-glement-OFFLINE-RP wiki!
+Welcome to the Reglement-OFFLINE-RP wiki!
